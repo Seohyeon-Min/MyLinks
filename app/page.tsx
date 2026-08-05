@@ -20,6 +20,13 @@ const links = [
     mark: "in",
     className: "linkedin",
   },
+  {
+    name: "Portfolio",
+    handle: "Explore my work",
+    href: "https://seohyeon-min.github.io/my_portfolio/",
+    mark: "PF",
+    className: "portfolio",
+  },
 ];
 
 export default function Home() {
@@ -31,7 +38,7 @@ export default function Home() {
         </div>
         <p className="eyebrow">MY LINKS</p>
         <h1 id="profile-name">Seohyeon Min</h1>
-        <p className="intro">반가워요. 저의 다양한 기록과 활동을 만나보세요.</p>
+        <p className="intro">Hi! Welcome to my little corner of the web.</p>
 
         <nav className="link-list" aria-label="소셜 미디어 링크">
           {links.map((link) => (

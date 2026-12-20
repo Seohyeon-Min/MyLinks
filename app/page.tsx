@@ -1,12 +1,5 @@
 const links = [
   {
-    name: "Instagram",
-    handle: "@eo.shyn",
-    href: "https://www.instagram.com/eo.shyn/",
-    mark: "IG",
-    className: "instagram",
-  },
-  {
     name: "GitHub",
     handle: "Seohyeon-Min",
     href: "https://github.com/Seohyeon-Min",

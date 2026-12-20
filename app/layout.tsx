@@ -9,7 +9,7 @@ const geist = Geist({
 
 export const metadata: Metadata = {
   title: "Seohyeon Min — Links",
-  description: "Seohyeon Min의 Instagram, GitHub, LinkedIn 링크를 한곳에서 만나보세요.",
+  description: "Seohyeon Min의 GitHub, LinkedIn, Portfolio 링크를 한곳에서 만나보세요.",
   metadataBase: new URL("https://seohyeon-min.github.io/MyLinks/"),
   openGraph: {
     title: "Seohyeon Min — Links",
